@@ -4,7 +4,7 @@
 
 ## 開啟設定面板
 
-點擊儀表板工具列右側的 ![settings](./icons/settings.svg) 圖示，即可開啟設定面板。
+點擊儀表板工具列右側的 ![settings](icons/settings.svg) 圖示，即可開啟設定面板。
 
 ---
 
@@ -131,5 +131,5 @@ Scouter9k 支援自動檢查更新功能，確保您使用的是最新版本。
 
 > **相關文件**：
 >
-> - 想了解更多操作方式，請參閱 [快速入門](./getting-started.md)
-> - 遇到設定相關問題，請參閱 [常見問題](./troubleshooting.md)
+> - 想了解更多操作方式，請參閱 [快速入門](getting-started)
+> - 遇到設定相關問題，請參閱 [常見問題](troubleshooting)

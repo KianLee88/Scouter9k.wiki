@@ -105,7 +105,7 @@ Email: your-email@example.com
 
 2. **資料表未建立**
    - 確認您已在目標資料庫中建立資料表
-   - 參閱[資料表操作](./table.md#建立新資料表)建立資料表
+   - 參閱[資料表操作](table.md#建立新資料表)建立資料表
 
 3. **資料表已刪除**
    - 若資料表已被刪除，需重新建立
@@ -122,7 +122,7 @@ Email: your-email@example.com
 
 2. **表格無欄位**
    - 若顯示「此表格沒有欄位」
-   - 請先在資料表中[新增欄位](./table.md#欄位管理)
+   - 請先在資料表中[新增欄位](table.md#欄位管理)
 
 3. **請先選擇表格**
    - 若顯示「請先選擇表格」
@@ -166,7 +166,7 @@ Email: your-email@example.com
 
 1. **API 金鑰未設定**
    - 若顯示「請輸入 Unsplash API 金鑰以載入背景圖片」
-   - 請先[設定 API 金鑰](./settings.md#設定-unsplash-api-金鑰)
+   - 請先[設定 API 金鑰](settings.md#設定-unsplash-api-金鑰)
 
 2. **網路連線問題**
    - 確認您的網路連線正常
@@ -178,7 +178,7 @@ Email: your-email@example.com
 
 4. **切換至其他背景模式**
    - 若問題持續，可暫時切換至「純色」或「自訂圖片」模式
-   - 參閱[背景設定](./settings.md#背景設定)
+   - 參閱[背景設定](settings.md#背景設定)
 
 ### 自訂圖片無法顯示
 
@@ -249,12 +249,12 @@ Email: your-email@example.com
 若上述解決方案無法解決您的問題，請：
 
 1. **查閱其他文件**
-   - [快速入門](./getting-started.md)
-   - [儀表板操作](./dashboard.md)
-   - [功能方塊使用指南](./widgets.md)
-   - [資料庫管理](./database.md)
-   - [資料表操作](./table.md)
-   - [設定說明](./settings.md)
+   - [快速入門](getting-started)
+   - [儀表板操作](dashboard)
+   - [功能方塊使用指南](widgets)
+   - [資料庫管理](database)
+   - [資料表操作](table)
+   - [設定說明](settings)
 
 2. **聯繫支援團隊**
    - 描述您遇到的問題
@@ -263,5 +263,5 @@ Email: your-email@example.com
 
 > **相關文件**：
 >
-> - 初次使用請參閱 [快速入門](./getting-started.md)
-> - 設定相關請參閱 [設定說明](./settings.md)
+> - 初次使用請參閱 [快速入門](getting-started)
+> - 設定相關請參閱 [設定說明](settings)

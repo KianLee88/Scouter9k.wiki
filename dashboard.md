@@ -12,10 +12,10 @@
 
 | 按鈕                               | 名稱         | 功能說明                                                       |
 | ---------------------------------- | ------------ | -------------------------------------------------------------- |
-| ![plus](./icons/plus.svg)         | 新增功能方塊 | 開啟功能方塊選擇器，新增時鐘、筆記、散佈圖或快速新增等功能方塊 |
-| ![database](./icons/database.svg) | 資料庫       | 開啟資料庫管理面板，管理您的資料庫與資料表                     |
-| ![maximize](./icons/maximize.svg) | 全螢幕       | 切換全螢幕顯示模式                                             |
-| ![settings](./icons/settings.svg) | 設定         | 開啟設定對話框，調整背景與檢查更新等應用程式設定               |
+| ![plus](icons/plus.svg)         | 新增功能方塊 | 開啟功能方塊選擇器，新增時鐘、筆記、散佈圖或快速新增等功能方塊 |
+| ![database](icons/database.svg) | 資料庫       | 開啟資料庫管理面板，管理您的資料庫與資料表                     |
+| ![maximize](icons/maximize.svg) | 全螢幕       | 切換全螢幕顯示模式                                             |
+| ![settings](icons/settings.svg) | 設定         | 開啟設定對話框，調整背景與檢查更新等應用程式設定               |
 
 ### 功能方塊網格區域
 
@@ -25,7 +25,7 @@
 
 ### 新增功能方塊
 
-1. 點擊工具列的 ![plus](./icons/plus.svg) 按鈕（新增功能方塊）
+1. 點擊工具列的 ![plus](icons/plus.svg) 按鈕（新增功能方塊）
 2. 在選擇器中選擇想要新增的功能方塊類型：
    - **時鐘**：顯示當前時間
    - **筆記**：快速筆記
@@ -38,7 +38,7 @@
 
 #### 新增時鐘操作示範
 
-![新增時鐘功能方塊](./videos/01-add-clock-widget.gif)
+![新增時鐘功能方塊](videos/01-add-clock-widget.gif)
 
 ### 拖曳移動
 
@@ -53,7 +53,7 @@
 
 #### 拖曳移動操作示範
 
-![拖曳移動功能方塊](./videos/03-drag-widget.gif)
+![拖曳移動功能方塊](videos/03-drag-widget.gif)
 
 ### 編輯功能方塊（含調整大小）
 
@@ -68,7 +68,7 @@
 
 #### 調整大小操作示範
 
-![調整功能方塊大小](./videos/04-resize-widget.gif)
+![調整功能方塊大小](videos/04-resize-widget.gif)
 
 ### 刪除功能方塊
 
@@ -82,7 +82,7 @@
 
 #### 刪除功能方塊操作示範
 
-![刪除功能方塊](./videos/05-delete-widget.gif)
+![刪除功能方塊](videos/05-delete-widget.gif)
 
 ## 全螢幕模式
 
@@ -92,24 +92,24 @@
 
 您可以使用以下任一方式進入全螢幕模式：
 
-- 點擊工具列的 ![maximize](./icons/maximize.svg) 按鈕
+- 點擊工具列的 ![maximize](icons/maximize.svg) 按鈕
 - 按下鍵盤上的 `F11` 鍵
 
 ### 離開全螢幕模式
 
 使用相同的方式即可離開全螢幕模式：
 
-- 再次點擊 ![maximize](./icons/maximize.svg) 按鈕
+- 再次點擊 ![maximize](icons/maximize.svg) 按鈕
 - 再次按下 `F11` 鍵
 
 #### 全螢幕模式操作示範
 
-![全螢幕模式](./videos/06-fullscreen-mode.gif)
+![全螢幕模式](videos/06-fullscreen-mode.gif)
 
 ---
 
 > **相關文件**：
 >
-> - 想了解各種功能方塊的詳細設定，請參閱 [功能方塊使用指南](./widgets.md)
-> - 想管理資料庫與資料表，請參閱 [資料庫管理](./database.md) 和 [資料表操作](./table.md)
-> - 想調整應用程式設定，請參閱 [設定說明](./settings.md)
+> - 想了解各種功能方塊的詳細設定，請參閱 [功能方塊使用指南](widgets)
+> - 想管理資料庫與資料表，請參閱 [資料庫管理](database) 和 [資料表操作](table)
+> - 想調整應用程式設定，請參閱 [設定說明](settings)

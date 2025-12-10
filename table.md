@@ -16,7 +16,7 @@ Scouter9k 提供直覺的麵包屑導航，讓您隨時掌握目前所在位置�
 
 ### 進入資料表
 
-1. 在儀表板工具列中，點擊 ![database](./icons/database.svg) 按鈕
+1. 在儀表板工具列中，點擊 ![database](icons/database.svg) 按鈕
 2. 點擊要進入的資料庫卡片
 3. 在資料庫的資料表列表中，點擊要操作的資料表
 
@@ -32,7 +32,7 @@ Scouter9k 提供直覺的麵包屑導航，讓您隨時掌握目前所在位置�
 2. 系統會自動建立一個新的資料表
 3. 點擊麵包屑上的資料表名稱，可修改為有意義的名稱
 
-![建立新資料表](./videos/10-create-table.gif)
+![建立新資料表](videos/10-create-table.gif)
 
 > **提示**：資料表名稱建議使用有意義的名稱，例如「每日測量數據」、「實驗記錄」等，方便日後辨識。
 
@@ -44,7 +44,7 @@ Scouter9k 提供直覺的麵包屑導航，讓您隨時掌握目前所在位置�
 2. 輸入新的名稱
 3. 按下 Enter 或點擊其他區域完成修改
 
-![編輯資料表名稱](./videos/19-edit-table-name.gif)
+![編輯資料表名稱](videos/19-edit-table-name.gif)
 
 ### 編輯資料表描述
 
@@ -54,7 +54,7 @@ Scouter9k 提供直覺的麵包屑導航，讓您隨時掌握目前所在位置�
 2. 輸入新的描述內容
 3. 點擊其他區域完成修改
 
-![編輯資料表描述](./videos/20-edit-table-description.gif)
+![編輯資料表描述](videos/20-edit-table-description.gif)
 
 ### 資料表資訊
 
@@ -74,11 +74,11 @@ Scouter9k 提供直覺的麵包屑導航，讓您隨時掌握目前所在位置�
 ### 新增欄位
 
 1. 進入資料表檢視畫面
-2. 點擊 ![plus](./icons/plus.svg)「新增欄位」按鈕（若無任何欄位，點擊「新增第一個欄位」）
+2. 點擊 ![plus](icons/plus.svg)「新增欄位」按鈕（若無任何欄位，點擊「新增第一個欄位」）
 3. 系統會自動建立一個新的欄位
 4. 點擊欄位標題可修改名稱、型態與單位
 
-![新增欄位](./videos/12-add-column.gif)
+![新增欄位](videos/12-add-column.gif)
 
 ### 編輯欄位名稱
 
@@ -86,7 +86,7 @@ Scouter9k 提供直覺的麵包屑導航，讓您隨時掌握目前所在位置�
 2. 輸入新的名稱
 3. 按下 Enter 或點擊其他區域完成修改
 
-![編輯欄位名稱](./videos/13-edit-column-name.gif)
+![編輯欄位名稱](videos/13-edit-column-name.gif)
 
 ### 欄位型態
 
@@ -108,7 +108,7 @@ Scouter9k 支援三種欄位型態：
 - **設定方式**：點擊欄位標題旁的單位區域，輸入單位
 - **顯示效果**：單位會顯示在欄位標題旁
 
-![編輯欄位單位](./videos/14-edit-column-unit.gif)
+![編輯欄位單位](videos/14-edit-column-unit.gif)
 
 ### 變更欄位型態
 
@@ -118,7 +118,7 @@ Scouter9k 支援三種欄位型態：
 2. 在下拉選單中選擇新的型態
 3. 型態會立即更新
 
-![變更欄位型態](./videos/15-change-column-type.gif)
+![變更欄位型態](videos/15-change-column-type.gif)
 
 變更欄位型態時，請注意以下事項：
 
@@ -132,12 +132,12 @@ Scouter9k 支援三種欄位型態：
 
 ### 刪除欄位
 
-1. 點擊工具列的 ![sliders-horizontal](./icons/sliders-horizontal.svg)「欄位」按鈕
+1. 點擊工具列的 ![sliders-horizontal](icons/sliders-horizontal.svg)「欄位」按鈕
 2. 在欄位列表中，找到要刪除的欄位
-3. 點擊該欄位旁的 ![trash-2](./icons/trash-2.svg) 按鈕
+3. 點擊該欄位旁的 ![trash-2](icons/trash-2.svg) 按鈕
 4. 再次點擊確認刪除
 
-![刪除欄位](./videos/16-delete-column.gif)
+![刪除欄位](videos/16-delete-column.gif)
 
 > **警告**：刪除欄位將同時刪除該欄位的所有資料，此操作無法復原。
 
@@ -145,7 +145,7 @@ Scouter9k 支援三種欄位型態：
 
 ### 新增資料列
 
-1. 在資料表檢視中，點擊 ![plus](./icons/plus.svg)「新增列」按鈕
+1. 在資料表檢視中，點擊 ![plus](icons/plus.svg)「新增列」按鈕
 2. 系統會在表格最下方新增一列空白資料
 3. 點擊各欄位的儲存格，輸入資料
 
@@ -200,7 +200,7 @@ Scouter9k 支援三種欄位型態：
 
 您可以自訂要顯示的欄位：
 
-1. 點擊工具列的 ![sliders-horizontal](./icons/sliders-horizontal.svg)「欄位」按鈕
+1. 點擊工具列的 ![sliders-horizontal](icons/sliders-horizontal.svg)「欄位」按鈕
 2. 勾選或取消勾選要顯示的欄位
 3. 表格會立即更新顯示
 
@@ -215,10 +215,10 @@ Scouter9k 支援三種欄位型態：
 | 按鈕                                           | 功能         | 說明                   |
 | ---------------------------------------------- | ------------ | ---------------------- |
 | —                                              | 每頁顯示     | 設定每頁顯示的資料筆數 |
-| ![chevrons-left](./icons/chevrons-left.svg)   | 前往第一頁   | 跳至資料的第一頁       |
-| ![chevron-left](./icons/chevron-left.svg)     | 前往上一頁   | 移至前一頁             |
-| ![chevron-right](./icons/chevron-right.svg)   | 前往下一頁   | 移至下一頁             |
-| ![chevrons-right](./icons/chevrons-right.svg) | 前往最後一頁 | 跳至資料的最後一頁     |
+| ![chevrons-left](icons/chevrons-left.svg)   | 前往第一頁   | 跳至資料的第一頁       |
+| ![chevron-left](icons/chevron-left.svg)     | 前往上一頁   | 移至前一頁             |
+| ![chevron-right](icons/chevron-right.svg)   | 前往下一頁   | 移至下一頁             |
+| ![chevrons-right](icons/chevrons-right.svg) | 前往最後一頁 | 跳至資料的最後一頁     |
 
 #### 頁面資訊
 
@@ -234,7 +234,7 @@ Scouter9k 支援三種欄位型態：
 2. 點擊資料表的刪除按鈕
 3. 再次點擊確認刪除
 
-![刪除資料表](./videos/11-delete-table.gif)
+![刪除資料表](videos/11-delete-table.gif)
 
 > **警告**：刪除資料表將同時刪除其中所有的欄位與資料，此操作無法復原。
 
@@ -253,10 +253,10 @@ Scouter9k 支援三種欄位型態：
 
 ## 下一步
 
-- [功能方塊使用指南](./widgets.md)：學習如何使用散佈圖功能方塊視覺化資料表中的資料
-- [資料庫管理](./database.md)：了解資料庫的管理操作
-- [快速入門](./getting-started.md)：回顧基本概念
+- [功能方塊使用指南](widgets)：學習如何使用散佈圖功能方塊視覺化資料表中的資料
+- [資料庫管理](database)：了解資料庫的管理操作
+- [快速入門](getting-started)：回顧基本概念
 
 ---
 
-> **提示**：如果您在操作過程中遇到問題，請參閱[常見問題](./troubleshooting.md)。
+> **提示**：如果您在操作過程中遇到問題，請參閱[常見問題](troubleshooting)。

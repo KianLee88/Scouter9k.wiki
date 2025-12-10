@@ -8,7 +8,7 @@
 
 ### 新增時鐘
 
-1. 點擊工具列的 ![plus](./icons/plus.svg) 按鈕
+1. 點擊工具列的 ![plus](icons/plus.svg) 按鈕
 2. 在選擇器中選擇「**時鐘**」
 3. 設定時間格式與字體大小
 4. 選擇功能方塊大小
@@ -16,7 +16,7 @@
 
 #### 新增時鐘操作示範
 
-![新增時鐘功能方塊](./videos/01-add-clock-widget.gif)
+![新增時鐘功能方塊](videos/01-add-clock-widget.gif)
 
 ### 時間格式選項
 
@@ -75,7 +75,7 @@
 
 ### 新增筆記
 
-1. 點擊工具列的 ![plus](./icons/plus.svg) 按鈕
+1. 點擊工具列的 ![plus](icons/plus.svg) 按鈕
 2. 在選擇器中選擇「**筆記**」
 3. 在內容欄位輸入 Markdown 格式的筆記
 4. 選擇功能方塊大小
@@ -83,7 +83,7 @@
 
 #### 新增筆記操作示範
 
-![新增筆記功能方塊](./videos/02-add-notes-widget.gif)
+![新增筆記功能方塊](videos/02-add-notes-widget.gif)
 
 ### Markdown 語法說明
 
@@ -159,7 +159,7 @@ console.log(greeting);
 
 ### 新增散佈圖
 
-1. 點擊工具列的 ![plus](./icons/plus.svg) 按鈕
+1. 點擊工具列的 ![plus](icons/plus.svg) 按鈕
 2. 在選擇器中選擇「**散佈圖**」
 3. 依序選擇資料來源
 4. 設定圖表選項
@@ -220,7 +220,7 @@ console.log(greeting);
 
 ### 新增快速新增功能方塊
 
-1. 點擊工具列的 ![plus](./icons/plus.svg) 按鈕
+1. 點擊工具列的 ![plus](icons/plus.svg) 按鈕
 2. 在選擇器中選擇「**快速新增**」
 3. 設定目標資料表與顯示欄位
 4. 選擇功能方塊大小
@@ -257,5 +257,5 @@ console.log(greeting);
 
 > **相關文件**：
 >
-> - 想了解儀表板基本操作，請參閱 [儀表板操作](./dashboard.md)
-> - 想管理資料庫與資料表，請參閱 [資料庫管理](./database.md) 和 [資料表操作](./table.md)
+> - 想了解儀表板基本操作，請參閱 [儀表板操作](dashboard)
+> - 想管理資料庫與資料表，請參閱 [資料庫管理](database) 和 [資料表操作](table)
